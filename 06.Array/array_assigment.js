@@ -475,3 +475,71 @@
 // let part = [1, 2, 3, 4, 5];
 // part.fill(0, 1, 3);
 // console.log("15.5", part); // [1, 0, 0, 4, 5]
+
+
+// let orders = [
+//     {
+//     orderId:1,
+//     products:[
+//         {name:"Laptop",price:50000,quantity:1},
+//         {name:"Mouse",price:500,quantity:2}
+//     ]
+// },
+// {
+//     orderId:2,
+//     products:[
+//         {name:"Mobile",price:20000,quantity:2},
+//         {name:"Headphone",price:2000,quantity:1}
+//     ]
+// }
+// ];
+// let total = 0;
+
+// for(const order of orders) {
+//     for (const product of order.products) {
+//         total += product.price*product.quantity
+//     }
+// }
+// console.log(total)
+
+// const employees = [
+//     {name:"Amit",department:"IT"},
+//     {name:"Rahul",department:"HR"},
+//     {name:"Priya",department:"IT"},
+//     {name:"Neha",department:"Sales"},
+//     {name:"Raj",department:"HR"},
+//     {name:"Karan",department:"IT"}
+// ]
+
+// let obj = {} 
+
+
+// for(let i=0;i<employees.length;i++){
+
+//     if(obj[employees[i].department]==undefined){
+//         obj[employees[i].department] = 1
+//     }else{
+//         obj[employees[i].department]++
+//     }
+// }
+// console.log(obj)
+
+
+const sales = [
+    {category:"Electronics",amount:5000},
+    {category:"Fashion",amount:2000},
+    {category:"Electronics",amount:3000},
+    {category:"Fashion",amount:4000},
+    {category:"Food",amount:1000},
+]
+let obj={}
+for(let i =0 ;i<sales.length;i++){
+    if(obj[sales[i].category]=="Electronics"){
+        obj[sales[i].amount] =1
+    }else if(obj[sales[i].category]=="Fashion"){
+        obj[sales[i].category]=1
+    }else if(obj[sales[i].category]=="Food"){
+        obj[sales[i].category]=1
+    }
+}
+console.log(obj)
