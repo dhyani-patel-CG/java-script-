@@ -253,6 +253,7 @@
 //     ["Yashvi", [88, 92, 89]]
 // ];
 
+// que - 30
 // for(let i=0; i<= codingGitaStudents.length-1; i++){
 //     let studentName = codingGitaStudents[i][0];
 //     let studentMarks = codingGitaStudents[i][1];
