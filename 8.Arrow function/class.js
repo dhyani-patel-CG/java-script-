@@ -193,3 +193,10 @@
 // }
 // let exp = cart.products.filter(ele=>products.price>=30000)
 // console.log(exp)
+
+let fruites = ["kiwi","apple","banana","apple","kiwi"];
+let ans = fruites.reduce((acc,curr)=>{
+    if(acc(curr)==undefined){
+        
+    }
+})
