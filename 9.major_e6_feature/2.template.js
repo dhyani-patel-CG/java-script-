@@ -35,3 +35,5 @@
 
 // let topic = ["HTML","CSS","JS","PYTHON","FIGMA"]
 // console.log(`We teach : ${ topic.splice(",")}`);
+
+
